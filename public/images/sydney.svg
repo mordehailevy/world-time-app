@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+  <defs>
+    <linearGradient id='g6' x1='0' x2='1'>
+      <stop offset='0' stop-color='#00d2ff'/>
+      <stop offset='1' stop-color='#3a7bd5'/>
+    </linearGradient>
+  </defs>
+  <rect width='1200' height='800' fill='url(#g6)' />
+  <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='72' fill='white'>Sydney — Opera House</text>
+</svg>

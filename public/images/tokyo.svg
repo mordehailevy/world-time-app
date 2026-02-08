@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Stylized Tokyo skyline placeholder (Shibuya / Tokyo Tower inspired) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Tokyo skyline illustration">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f1724"/>
+      <stop offset="100%" stop-color="#182235"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" />
+
+  <!-- distant skyline -->
+  <g fill="#94a3b8" opacity="0.9">
+    <rect x="80" y="420" width="120" height="280" rx="6" />
+    <rect x="220" y="360" width="160" height="340" rx="6" />
+    <rect x="420" y="300" width="200" height="400" rx="6" />
+    <rect x="680" y="260" width="140" height="440" rx="6" />
+    <rect x="860" y="220" width="240" height="480" rx="6" />
+    <rect x="1160" y="300" width="160" height="400" rx="6" />
+  </g>
+
+  <!-- Tokyo Tower inspired spire -->
+  <g transform="translate(920,200)">
+    <polygon points="0,0 20,260 -20,260" fill="#ffd166" opacity="0.95" />
+    <rect x="-6" y="260" width="12" height="120" fill="#ffd166" />
+  </g>
+
+  <!-- foreground street block -->
+  <rect x="0" y="720" width="1600" height="180" fill="#0b1220" />
+  <text x="800" y="800" font-family="sans-serif" font-size="28" fill="#94a3b8" text-anchor="middle">Shibuya — Tokyo</text>
+</svg>
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+  <defs>
+    <linearGradient id='g4' x1='0' x2='1'>
+      <stop offset='0' stop-color='#0ba360'/>
+      <stop offset='1' stop-color='#45caff'/>
+    </linearGradient>
+  </defs>
+  <rect width='1200' height='800' fill='url(#g4)' />
+  <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica, sans-serif' font-size='72' fill='rgba(255,255,255,0.95)'>Tokyo — Shibuya</text>
+</svg>
