@@ -15,7 +15,7 @@ function App() {
         <nav className="navbar">
           <div className="navbar-container">
             <Link to="/" className="logo" onClick={() => setIsMenuOpen(false)}>
-              <span className="logo-icon">🌍</span>
+              <span className="logo-icon">◷</span>
               <span className="logo-text">
                 <span className="logo-primary">World</span>
                 <span className="logo-secondary">Time</span>
@@ -36,7 +36,7 @@ function App() {
                 className="nav-link"
                 onClick={() => setIsMenuOpen(false)}
               >
-                <span className="nav-icon">🏠</span>
+                <span className="nav-icon">◉</span>
                 <span>Home</span>
               </Link>
               <Link 
@@ -44,7 +44,7 @@ function App() {
                 className="nav-link"
                 onClick={() => setIsMenuOpen(false)}
               >
-                <span className="nav-icon">ℹ️</span>
+                <span className="nav-icon">ⓘ</span>
                 <span>About</span>
               </Link>
               
@@ -53,7 +53,7 @@ function App() {
                 onClick={() => setDarkMode(!darkMode)}
                 title={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
               >
-                <span className="theme-icon">{darkMode ? '☀️' : '🌙'}</span>
+                <span className="theme-icon">{darkMode ? '◐' : '◑'}</span>
                 <span className="theme-label">{darkMode ? 'Light' : 'Dark'}</span>
               </button>
             </div>

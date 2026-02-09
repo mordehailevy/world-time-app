@@ -575,19 +575,11 @@ body {
 }
 
 .city-header {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
   margin-bottom: 0.5rem;
 }
 
-.city-icon {
-  font-size: 2.5rem;
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
-}
-
 .city-name {
-  font-size: 2rem;
+  font-size: 2.2rem;
   font-weight: 800;
   margin: 0;
   letter-spacing: -0.02em;
@@ -808,29 +800,96 @@ body {
 }
 
 /* ABOUT PAGE */
+.about-page {
+  min-height: 80vh;
+}
+
 .about-content {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
   gap: 4rem;
   max-width: 1200px;
   margin: 0 auto;
+  padding: 2rem 5vw 5rem;
+}
+
+.features-section,
+.tech-section {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius);
+  padding: 3rem;
+  transition: var(--transition-smooth);
+  box-shadow: var(--shadow-md);
+}
+
+.features-section:hover,
+.tech-section:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(102, 126, 234, 0.3);
 }
 
 .about-content h2 {
-  font-size: 2.5rem;
+  font-size: 2rem;
   margin-bottom: 2rem;
   font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.02em;
 }
 
-.about-content ul {
+.feature-list,
+.tech-list {
   list-style: none;
-  font-size: 1.3rem;
-  line-height: 1.8;
+  font-size: 1.1rem;
+  line-height: 2;
 }
 
-.about-content li {
-  padding: 0.75rem 0;
+.feature-list li,
+.tech-list li {
+  padding: 0.75rem 0 0.75rem 2rem;
+  position: relative;
   opacity: 0.9;
+  transition: var(--transition-smooth);
+}
+
+.feature-list li:hover,
+.tech-list li:hover {
+  opacity: 1;
+  transform: translateX(5px);
+}
+
+.feature-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.tech-list li::before {
+  content: '●';
+  position: absolute;
+  left: 0;
+  color: #764ba2;
+  font-size: 1.2rem;
+}
+
+.app.light .features-section,
+.app.light .tech-section {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(102, 126, 234, 0.2);
+}
+
+.app.light .features-section:hover,
+.app.light .tech-section:hover {
+  border-color: rgba(102, 126, 234, 0.4);
 }
 
 /* ========================================
@@ -976,6 +1035,26 @@ body {
     top: 1.5rem;
     left: 1.5rem;
     padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem 3vw 3rem;
+  }
+
+  .features-section,
+  .tech-section {
+    padding: 2rem;
+  }
+
+  .about-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .feature-list,
+  .tech-list {
     font-size: 1rem;
   }
 }

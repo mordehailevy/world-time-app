@@ -55,9 +55,14 @@ function CityDetails() {
   const handleBack = () => navigate('/');
 
   const getDayNightIcon = () => {
+    if (!city) return '☀️';
     const now = new Date();
-    const hour = now.getHours();
-    return hour >= 6 && hour < 20 ? '☀️' : '🌙';
+    const cityHour = parseInt(now.toLocaleString('en-US', { 
+      timeZone: city.timezone,
+      hour: '2-digit',
+      hour12: false
+    }));
+    return cityHour >= 6 && cityHour < 20 ? '☀️' : '🌙';
   };
 
   if (!city) {

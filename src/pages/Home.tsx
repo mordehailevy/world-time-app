@@ -49,7 +49,7 @@ function Home() {
   return (
     <div className="home-page">
       <header className="hero">
-        <h1 className="hero-title">🌍 World Time</h1>
+        <h1 className="hero-title">World Time</h1>
         <p className="hero-subtitle">
           Discover local time in the world's most beautiful cities
         </p>
@@ -73,7 +73,6 @@ function Home() {
             
             <div className="city-content">
               <div className="city-header">
-                <span className="city-icon">🏙️</span>
                 <h2 className="city-name">{city.name}</h2>
               </div>
               <p className="city-time">{timeById[city.id] || '...'}</p>
