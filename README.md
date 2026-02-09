@@ -122,7 +122,7 @@ MIT License - feel free to use this project for learning or portfolio purposes.
 
 ## 👨‍💻 Developer
 
-Built with ❤️ by a senior software engineer with 10+ years of experience.
+Built with passion by an experienced software engineer.
 
 ---
 
